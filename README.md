@@ -42,7 +42,7 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
   "document_number": "2026-24346",
   "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z",
   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24346.pdf",
-  "public_inspection_pdf_url": null,
+  "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-24346.pdf?1795641312",
   "publication_date": "2026-11-30",
   "agencies": [
     {
@@ -66,7 +66,7 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
   ],
   "excerpts": "The Board and the Bureau (collectively, Agencies) are publishing final rules amending the official interpretations for the Agencies' regulations that implement the Truth in Lending Act (TILA). The Dodd-Frank Wall Street Reform and Consumer Protection...",
   "_sourceUrl": "https://www.federalregister.gov/api/v1/documents.json?per_page=20",
-  "_extractedAt": "2026-11-29T14:46:47.655Z"
+  "_extractedAt": "2026-11-30T18:58:45.895Z"
 }
 ```
 
